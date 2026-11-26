@@ -1,26 +1,45 @@
-@import "tailwindcss";
+ @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@keyframes borderSpin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@keyframes starGlitter {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.85;
+    filter: drop-shadow(0 0 6px rgba(103, 232, 249, 0.45));
+  }
+  50% {
+    transform: scale(1.16) rotate(12deg);
+    opacity: 1;
+    filter: drop-shadow(0 0 14px rgba(232, 121, 249, 0.85));
+  }
+}
+
+.spin-border-layer {
+  position: absolute;
+  inset: -65%;
+  width: 230%;
+  height: 230%;
+  background: conic-gradient(
+    from 0deg,
+    #22d3ee,
+    #818cf8,
+    #e879f9,
+    #34d399,
+    #22d3ee
+  );
+  animation: borderSpin 5s linear infinite;
+  z-index: 0;
+}
+
+.star-glitter-anim {
+  animation: starGlitter 2.2s ease-in-out infinite;
 }
