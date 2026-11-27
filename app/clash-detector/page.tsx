@@ -59,9 +59,9 @@ const BASE_SCHEDULE: ScheduleItem[] = [
     code: "SIT 107",
     title: "Object-Oriented & Structured Systems",
     day: "Mon",
-    startHour: 8,
-    durationHours: 2,
-    venue: "ICT Block • Lab 02",
+    startHour: 7,
+    durationHours: 3,
+    venue: "F3 Lab ",
     type: "Lecture",
   },
   {
