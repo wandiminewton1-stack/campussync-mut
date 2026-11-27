@@ -69,9 +69,9 @@ const BASE_SCHEDULE: ScheduleItem[] = [
     code: "PROG 101",
     title: "Programming Fundamentals (C)",
     day: "Mon",
-    startHour: 11,
-    durationHours: 2,
-    venue: "Computing Lab • Room 104",
+    startHour: 1,
+    durationHours: 3,
+    venue: "F4 lab",
     type: "Lab",
   },
   {
